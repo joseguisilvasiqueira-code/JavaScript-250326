@@ -1,0 +1,131 @@
+    <html>  
+            <head>
+                <title>Aula 03</title>
+                <script>
+                    //Variável do tipo objeto
+                    let pessoa = {
+                        nome: "Helton",
+                        idade: 72,
+                        profissao: 'Coordenador',   
+                        salario_mes: 97125.40,
+                        cabeludo: false
+                    }
+                    console.log('Tipo: ' + typeof pessoa);
+                    console.log('Valor: ', pessoa);
+                    console.log('Nome: ', pessoa.nome);
+                    console.log('Salário: ', pessoa.salario_mes);
+
+                    pessoa.salario_mes = 97125.42;
+                    console.log('Salário ATUALIZADO: ', pessoa.salario_mes);
+
+                    let professores = {
+                        nome_curso: 'ADS' ,
+                        coordenador: pessoa,
+                        instituicao: 'UP'
+                    }
+                    console.log(curso);
+
+                    //Variável do tipo array
+                    let professore = [
+                        {nome: 'Juliana', materia: 'Java', salario: 40231.90},
+                        {nome: 'João Victor', materia: 'Algoritmos', salario: 60321.82},
+                        {nome: 'Thiago Detoni', materia: 'Banco de Dados', salario: 300452.12},
+                    ]
+                    console.log("Tipo: ", typeof professores);
+                    console.log("Valor: ", professores);
+                    console.log("Professor 2" , professores [1]);
+
+                    curso.professores = professores;
+                    console.log("Curso Final: ", curso);
+                    console.log("Salario do Detoni: ", curso.professores[2].salario);
+                    
+                    //Criando uma função com nome saudacao
+                    let sauda = function saudacao(){
+                        console.log('Olá, seja bem vindo!');   
+                    }
+                    //saudacao();
+                    //console.log("Tipo: ", typeof saudacao);
+                    console.log("Tipo de sauda: ", typeof sauda);
+
+                    function cumprimenta(nome){
+                        console.log(`Boa noite ${nome}, bem vindo a uma aula TOP!`);
+                    }
+                    cumprimenta();
+                    cumprimenta("Alex");
+
+                    let fruta = "Abacaxi";
+                    console.log("Tipo: ", typeof fruta);
+                    fruta = "Maçã" + 123;
+                    console.log("Tipo: ", typeof fruta);
+
+                    let idade = 22;
+                    console.log("Tipo idade: ", typeof idade);
+                    idade = 23 + ' anos';
+                    console.log("Novo tipo idade: ", typeof idade);
+
+                    let preco = 45,99;
+                    console.log("Tipo de preço: ", typeof preco);
+                    let precoConvertido = String(preco);
+                    console.log("Novo tipo de preço: ", typeof precoConvertido);
+
+                    let dia = "" + 23;
+                    console.log("Tipo de dia: ", typeof dia);
+                    diaMes = Number(dia);
+                    console.log("Tipo de diaMes: ", typeof diaMes);
+                    console.log("Valor dia mês: ", diaMes);
+
+                    if('5' == 5){
+                        console.log("5 string é igual a 5 número");
+                    }
+
+                    if('5' === 5){
+                        console.log("5 string é estritamente igual a 5 número");
+                    }
+
+                    if(true){
+                        console.log("É verdadeiro!");
+                    }else{
+                        console.log("Não é verdadeiro!")
+                    }
+
+                    const CARRO = "Punto";
+                    if(CARRO === "Corsa"){
+                        console.log("Marca: GM");
+                    }else if(CARRO === "Hilux"){
+                        console.log("Marca Toyota");
+                    }else if(CARRO === "Punto"){
+                        console.log("Marca: Fiat")
+                    }else if(CARRO === "Panto"){
+                        console.log("Marca: GTA");
+                    }
+
+                    for(let i; i < 50; i++){
+                         if(i === 15){
+                            continue;
+                        }
+
+                         console.log("Valor de i: ", i);
+
+                        if(i === 20){
+                            break;
+                        }
+                    }
+
+                    let j = 10;
+                    for(;;){
+                        if(j <= 5) break;
+                        console.log("Valor de j: ", j);
+                        j--
+                    }
+
+                    let k = 1;
+                    while(k <= 10){
+                        console.log("Valor de k: ", k);
+                        k++;
+                    }
+                </script>
+            </head>
+            <body>
+                <h3>Aula #03</h3>
+            </body>
+    </html>
